@@ -36,12 +36,3 @@ Bill summary rules: per-item discounts applied first, **5% tax**, and **free shi
     ├── product.js
     └── cart.js
 ```
-
-## Run it
-
-Open `index.html` directly, or serve the folder:
-
-```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
